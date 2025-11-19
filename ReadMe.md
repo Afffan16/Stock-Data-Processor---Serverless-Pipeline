@@ -14,9 +14,9 @@ Serverless pipeline that automatically processes stock pricing CSV files uploade
 
 ## Architecture
 
-```
+
 ![Architecture Diagram](./architecture_diagram.png)
-```
+
 
 ## Repository Contents
 ```
